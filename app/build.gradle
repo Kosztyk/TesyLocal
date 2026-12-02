@@ -1,0 +1,1 @@
+plugins { id 'com.android.application' }; android { namespace 'bg.tesylocal'; compileSdk 35; defaultConfig { applicationId 'bg.tesylocal'; minSdk 26; targetSdk 34; versionCode 10; versionName '3.5.1' } }
